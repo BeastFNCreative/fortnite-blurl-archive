@@ -2079,6 +2079,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [htwfYKordMNqzkJPup](blurls/htwfYKordMNqzkJPup.json) | LUDMILLA - Cheguei (Instrumental)                                             |
 | [YNbSUFZbrdsWdCUUfV](blurls/YNbSUFZbrdsWdCUUfV.json) | LUDMILLA - Cheguei (Preview)                                                  |
 | [GqSMmdlmEbacevLBGd](blurls/GqSMmdlmEbacevLBGd.json) | LUDMILLA - Cheguei (Stereo Track)                                             |
+| [OigkUhVGrFhnmXErzu](blurls/OigkUhVGrFhnmXErzu.json) | Lykke Li, The Magician - I Follow Rivers (The Magician Remix)                 |
+| [yWbwVrpJCinZIZCnsl](blurls/yWbwVrpJCinZIZCnsl.json) | Lykke Li, The Magician - I Follow Rivers (The Magician Remix) (Instrumental)  |
+| [pClPJVcRjHjHfElFCj](blurls/pClPJVcRjHjHfElFCj.json) | Lykke Li, The Magician - I Follow Rivers (The Magician Remix) (Preview)       |
+| [qvsJrXVTwmPacfBBVq](blurls/qvsJrXVTwmPacfBBVq.json) | Lykke Li, The Magician - I Follow Rivers (The Magician Remix) (Stereo Track)  |
 | [XQTZKKERhaeTfwarpT](blurls/XQTZKKERhaeTfwarpT.json) | Lyn, ATLUS Sound Team, ATLUS GAME MUSIC - Life Will Change                    |
 | [BrzteJWrgZmQQZXtmK](blurls/BrzteJWrgZmQQZXtmK.json) | Lyn, ATLUS Sound Team, ATLUS GAME MUSIC - Life Will Change (Instrumental)     |
 | [QoWlfDQnBetkTKjKWH](blurls/QoWlfDQnBetkTKjKWH.json) | Lyn, ATLUS Sound Team, ATLUS GAME MUSIC - Life Will Change (Preview)          |
@@ -2215,6 +2219,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [ipsfKmKXUdSvQZaimp](blurls/ipsfKmKXUdSvQZaimp.json) | Metallica - Wherever I May Roam (Instrumental)                                |
 | [plkhwzSZLKkuDkJkuP](blurls/plkhwzSZLKkuDkJkuP.json) | Metallica - Wherever I May Roam (Preview)                                     |
 | [tBoiqEtRdAjeGykxZj](blurls/tBoiqEtRdAjeGykxZj.json) | Metallica - Wherever I May Roam (Stereo Track)                                |
+| [tKuZEhGoYtFXpLUIEA](blurls/tKuZEhGoYtFXpLUIEA.json) | Metric - Black Sheep                                                          |
+| [JQlCwxuESASYeZRUFp](blurls/JQlCwxuESASYeZRUFp.json) | Metric - Black Sheep (Instrumental)                                           |
+| [EdfyKnptCIeQVfnxgy](blurls/EdfyKnptCIeQVfnxgy.json) | Metric - Black Sheep (Preview)                                                |
+| [mqwIFzlYGxWcJYWUPB](blurls/mqwIFzlYGxWcJYWUPB.json) | Metric - Black Sheep (Stereo Track)                                           |
 | [WcMBWDRxVECRdNePkF](blurls/WcMBWDRxVECRdNePkF.json) | mgk, YUNGBLUD & Travis Barker - I Think I'm OKAY                              |
 | [MCvXDQObdKQqjzeoqk](blurls/MCvXDQObdKQqjzeoqk.json) | mgk, YUNGBLUD & Travis Barker - I Think I'm OKAY (Instrumental)               |
 | [JeCMiwimzhNKVIESDf](blurls/JeCMiwimzhNKVIESDf.json) | mgk, YUNGBLUD & Travis Barker - I Think I'm OKAY (Preview)                    |
@@ -2699,6 +2707,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [jDqOgGtRgEjnxzxYzp](blurls/jDqOgGtRgEjnxzxYzp.json) | SAWTOWNE ft. Hatsune Miku - M@GICAL☆CURE! LOVE SHOT! (Instrumental)           |
 | [MAxEtvfQRCRpyqamPM](blurls/MAxEtvfQRCRpyqamPM.json) | SAWTOWNE ft. Hatsune Miku - M@GICAL☆CURE! LOVE SHOT! (Preview)                |
 | [RIvidDmqBGlrGRBmwZ](blurls/RIvidDmqBGlrGRBmwZ.json) | SAWTOWNE ft. Hatsune Miku - M@GICAL☆CURE! LOVE SHOT! (Stereo Track)           |
+| [gdgpdnRwcBXWsWrvWf](blurls/gdgpdnRwcBXWsWrvWf.json) | Sea Shanty - Wellerman                                                        |
+| [sLwErlccmgRUaBtMMU](blurls/sLwErlccmgRUaBtMMU.json) | Sea Shanty - Wellerman (Instrumental)                                         |
+| [qMygOAJQcuWHhNolwg](blurls/qMygOAJQcuWHhNolwg.json) | Sea Shanty - Wellerman (Preview)                                              |
+| [bCwfffJHLDrIHNfnPY](blurls/bCwfffJHLDrIHNfnPY.json) | Sea Shanty - Wellerman (Stereo Track)                                         |
 | [yXIaDxPqamKbNUezIH](blurls/yXIaDxPqamKbNUezIH.json) | Sean Paul - Get Busy                                                          |
 | [eOrFVVTELjbsrRgECA](blurls/eOrFVVTELjbsrRgECA.json) | Sean Paul - Get Busy (Instrumental)                                           |
 | [jRGDJghrkMqvCHCjhb](blurls/jRGDJghrkMqvCHCjhb.json) | Sean Paul - Get Busy (Preview)                                                |
