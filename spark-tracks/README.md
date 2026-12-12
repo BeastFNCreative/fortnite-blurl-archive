@@ -103,6 +103,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [eLGssorqldhwKMlsul](blurls/eLGssorqldhwKMlsul.json) | Almost Tomorrow - My Sound (Instrumental)                                     |
 | [ppvUXAJntokxpICfMa](blurls/ppvUXAJntokxpICfMa.json) | Almost Tomorrow - My Sound (Preview)                                          |
 | [USLTzPOAJfSdOuddqC](blurls/USLTzPOAJfSdOuddqC.json) | Almost Tomorrow - My Sound (Stereo Track)                                     |
+| [fpqYCuwcumYOtrlpmZ](blurls/fpqYCuwcumYOtrlpmZ.json) | Altitude Music - Dance of the Sugarplum Fairy                                 |
+| [NNQjizkLiJQPYaAtdS](blurls/NNQjizkLiJQPYaAtdS.json) | Altitude Music - Dance of the Sugarplum Fairy (Instrumental)                  |
+| [TXbsAdXSscVkGRUANT](blurls/TXbsAdXSscVkGRUANT.json) | Altitude Music - Dance of the Sugarplum Fairy (Preview)                       |
+| [DIhwsSIHLDCBpdUZBX](blurls/DIhwsSIHLDCBpdUZBX.json) | Altitude Music - Dance of the Sugarplum Fairy (Stereo Track)                  |
 | [nRUWWNRJtqJBRKDKbJ](blurls/nRUWWNRJtqJBRKDKbJ.json) | Alt-Life Music - Drill Dark                                                   |
 | [IzTahbwZfSsHrWZsQF](blurls/IzTahbwZfSsHrWZsQF.json) | Alt-Life Music - Drill Dark (Instrumental)                                    |
 | [MfltdgdRiQAufsCRma](blurls/MfltdgdRiQAufsCRma.json) | Alt-Life Music - Drill Dark (Preview)                                         |
@@ -345,6 +349,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [PpQimfhlVkbnJZPRiZ](blurls/PpQimfhlVkbnJZPRiZ.json) | BKtherula - Big Feeling (Instrumental)                                        |
 | [DLJqUfzYnRxwSpgaoJ](blurls/DLJqUfzYnRxwSpgaoJ.json) | BKtherula - Big Feeling (Preview)                                             |
 | [tmolXammlbVkJTZuWG](blurls/tmolXammlbVkJTZuWG.json) | BKtherula - Big Feeling (Stereo Track)                                        |
+| [UrhMRMSiPdTCRJBXqX](blurls/UrhMRMSiPdTCRJBXqX.json) | Black Sabbath - Paranoid                                                      |
+| [pUvftyzmLDLEhcNyix](blurls/pUvftyzmLDLEhcNyix.json) | Black Sabbath - Paranoid (Instrumental)                                       |
+| [AhVJSfZENpTVqseYtp](blurls/AhVJSfZENpTVqseYtp.json) | Black Sabbath - Paranoid (Preview)                                            |
+| [IjhDUZlZBAUjMtUhtN](blurls/IjhDUZlZBAUjMtUhtN.json) | Black Sabbath - Paranoid (Stereo Track)                                       |
 | [ILfPPkkniPTicvLVXW](blurls/ILfPPkkniPTicvLVXW.json) | Bleachers - I Wanna Get Better                                                |
 | [HimBTtlfZedCrPwnCT](blurls/HimBTtlfZedCrPwnCT.json) | Bleachers - I Wanna Get Better (Instrumental)                                 |
 | [KZpOMROMJHgVexOnMp](blurls/KZpOMROMJHgVexOnMp.json) | Bleachers - I Wanna Get Better (Preview)                                      |
@@ -649,6 +657,18 @@ Jam Track Audio Data from Fortnite Festival.
 | [ShntqhqsoxyCZyjOzW](blurls/ShntqhqsoxyCZyjOzW.json) | DragonForce - Through the Fire and Flames (Instrumental)                      |
 | [YqNMhHmCErMmhoumwg](blurls/YqNMhHmCErMmhoumwg.json) | DragonForce - Through the Fire and Flames (Preview)                           |
 | [fdaviFcgSXhzLINppu](blurls/fdaviFcgSXhzLINppu.json) | DragonForce - Through the Fire and Flames (Stereo Track)                      |
+| [WxnvaleNvqQbeLWMkS](blurls/WxnvaleNvqQbeLWMkS.json) | Drake - NOKIA                                                                 |
+| [YeTSlqzQLbZateIaEZ](blurls/YeTSlqzQLbZateIaEZ.json) | Drake - NOKIA (Instrumental)                                                  |
+| [ZPttvHYywiAnnAqomS](blurls/ZPttvHYywiAnnAqomS.json) | Drake - NOKIA (Preview)                                                       |
+| [FLcMrJspjRCBBZJaVb](blurls/FLcMrJspjRCBBZJaVb.json) | Drake - NOKIA (Stereo Track)                                                  |
+| [YOxGpARZRjiUNKsLQw](blurls/YOxGpARZRjiUNKsLQw.json) | Drake - Princess                                                              |
+| [tMuAmKGncorahUBSbp](blurls/tMuAmKGncorahUBSbp.json) | Drake - Princess (Instrumental)                                               |
+| [AmVjHxNKmhicwdwLLv](blurls/AmVjHxNKmhicwdwLLv.json) | Drake - Princess (Preview)                                                    |
+| [KBNGqMsGTDwJiVAnyG](blurls/KBNGqMsGTDwJiVAnyG.json) | Drake - Princess (Stereo Track)                                               |
+| [ZEfMhgKkGFIBXqXDyy](blurls/ZEfMhgKkGFIBXqXDyy.json) | Drake - Whisper My Name                                                       |
+| [NERzZZbHydcpDvrTop](blurls/NERzZZbHydcpDvrTop.json) | Drake - Whisper My Name (Instrumental)                                        |
+| [BHWkFQJMUhNFURuQBU](blurls/BHWkFQJMUhNFURuQBU.json) | Drake - Whisper My Name (Preview)                                             |
+| [gPYkJKnBppJtMJmHtc](blurls/gPYkJKnBppJtMJmHtc.json) | Drake - Whisper My Name (Stereo Track)                                        |
 | [oliHUgEIZCaumIBUDr](blurls/oliHUgEIZCaumIBUDr.json) | DRAM ft. Lil Yachty - Broccoli                                                |
 | [CmABtvRvyzApaVxUhs](blurls/CmABtvRvyzApaVxUhs.json) | DRAM ft. Lil Yachty - Broccoli (Instrumental)                                 |
 | [EwShCuWGHHGqjphHKK](blurls/EwShCuWGHHGqjphHKK.json) | DRAM ft. Lil Yachty - Broccoli (Preview)                                      |
@@ -1025,6 +1045,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [TVAnzomvIPsxucTDcA](blurls/TVAnzomvIPsxucTDcA.json) | Epic Games - Ride (Instrumental)                                              |
 | [jheBTzvdzPOQueOtyL](blurls/jheBTzvdzPOQueOtyL.json) | Epic Games - Ride (Preview)                                                   |
 | [sJwUjIrwBtdzzhzeAq](blurls/sJwUjIrwBtdzzhzeAq.json) | Epic Games - Ride (Stereo Track)                                              |
+| [TKSlENkHSMgbwVviiL](blurls/TKSlENkHSMgbwVviiL.json) | Epic Games - Rowdy                                                            |
+| [jTIyeVLxIcmuLtaAxZ](blurls/jTIyeVLxIcmuLtaAxZ.json) | Epic Games - Rowdy (Instrumental)                                             |
+| [vJLnTVQjiqeMHpKgZF](blurls/vJLnTVQjiqeMHpKgZF.json) | Epic Games - Rowdy (Preview)                                                  |
+| [ZzDAveibtulnEPxKrg](blurls/ZzDAveibtulnEPxKrg.json) | Epic Games - Rowdy (Stereo Track)                                             |
 | [hwrgbMGArHSkLSwbDw](blurls/hwrgbMGArHSkLSwbDw.json) | Epic Games - Run It                                                           |
 | [ZsKUhFRKmMBezZKMwJ](blurls/ZsKUhFRKmMBezZKMwJ.json) | Epic Games - Run It (Instrumental)                                            |
 | [vCsBrGbbqpbvGkiKjq](blurls/vCsBrGbbqpbvGkiKjq.json) | Epic Games - Run It (Preview)                                                 |
@@ -1133,6 +1157,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [SDorQtoHeNUeItjlDu](blurls/SDorQtoHeNUeItjlDu.json) | Epic Games - The Spirit Realm (Preview) (v2)                                  |
 | [uUlBJRRSNXgfVwpeeG](blurls/uUlBJRRSNXgfVwpeeG.json) | Epic Games - The Spirit Realm (Stereo Track)                                  |
 | [QdOpJmnIAxzCmtRnfB](blurls/QdOpJmnIAxzCmtRnfB.json) | Epic Games - The Spirit Realm (Stereo Track) (v2)                             |
+| [WvHOPNWWyVBzMVktrd](blurls/WvHOPNWWyVBzMVktrd.json) | Epic Games - The Wardens                                                      |
+| [bjRtHcjvEcJOBgcDrf](blurls/bjRtHcjvEcJOBgcDrf.json) | Epic Games - The Wardens (Instrumental)                                       |
+| [oIBOqaSHttffeXYAYg](blurls/oIBOqaSHttffeXYAYg.json) | Epic Games - The Wardens (Preview)                                            |
+| [koQoeAlAytrsOkOGaN](blurls/koQoeAlAytrsOkOGaN.json) | Epic Games - The Wardens (Stereo Track)                                       |
 | [btAtdGiPPpNhPjzOlx](blurls/btAtdGiPPpNhPjzOlx.json) | Epic Games - Touch the Sun                                                    |
 | [ZmNxnDGIYgRbAMFrXX](blurls/ZmNxnDGIYgRbAMFrXX.json) | Epic Games - Touch the Sun (Instrumental)                                     |
 | [UhUeFphyWngRCpauMP](blurls/UhUeFphyWngRCpauMP.json) | Epic Games - Touch the Sun (Preview)                                          |
@@ -1153,6 +1181,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [PancuuYbVjaBkxuxcc](blurls/PancuuYbVjaBkxuxcc.json) | Epic Games - Way Too Fast (Instrumental)                                      |
 | [HcMKiDFnjuZwANctFE](blurls/HcMKiDFnjuZwANctFE.json) | Epic Games - Way Too Fast (Preview)                                           |
 | [HyluaaNJyYhJnbLYsR](blurls/HyluaaNJyYhJnbLYsR.json) | Epic Games - Way Too Fast (Stereo Track)                                      |
+| [nrhmQSfPemFTzwZFGe](blurls/nrhmQSfPemFTzwZFGe.json) | Epic Games - Welcome to Barrier Bay                                           |
+| [YcVwINOLYyKVABFIHM](blurls/YcVwINOLYyKVABFIHM.json) | Epic Games - Welcome to Barrier Bay (Instrumental)                            |
+| [ZKGyUtkMhzREfUOOgq](blurls/ZKGyUtkMhzREfUOOgq.json) | Epic Games - Welcome to Barrier Bay (Preview)                                 |
+| [bzjoKPMBdZMewzvXCC](blurls/bzjoKPMBdZMewzvXCC.json) | Epic Games - Welcome to Barrier Bay (Stereo Track)                            |
 | [UWeenHLjRvFcGqpCni](blurls/UWeenHLjRvFcGqpCni.json) | Epic Games - When I Let the Music Play                                        |
 | [VOYYgCdBqzhQdJNCUE](blurls/VOYYgCdBqzhQdJNCUE.json) | Epic Games - When I Let the Music Play (Instrumental)                         |
 | [khKwEqBRfWATqQsKqr](blurls/khKwEqBRfWATqQsKqr.json) | Epic Games - When I Let the Music Play (Preview)                              |
@@ -1197,6 +1229,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [SJpyecHaAuiCAtoYkZ](blurls/SJpyecHaAuiCAtoYkZ.json) | Epic Games ft. Murda Beatz - Spies! (Murda Beatz Remix) (Instrumental)        |
 | [mRTXOopEZAazIXbtqx](blurls/mRTXOopEZAazIXbtqx.json) | Epic Games ft. Murda Beatz - Spies! (Murda Beatz Remix) (Preview)             |
 | [nBoERKBduDdTMXWiTW](blurls/nBoERKBduDdTMXWiTW.json) | Epic Games ft. Murda Beatz - Spies! (Murda Beatz Remix) (Stereo Track)        |
+| [pObrVPOcmxxNXVWlcu](blurls/pObrVPOcmxxNXVWlcu.json) | Eric Johnson - Cliffs of Dover                                                |
+| [nvSXQlnBIywdubsUwz](blurls/nvSXQlnBIywdubsUwz.json) | Eric Johnson - Cliffs of Dover (Instrumental)                                 |
+| [BpayZIjwVRqCPsHKBW](blurls/BpayZIjwVRqCPsHKBW.json) | Eric Johnson - Cliffs of Dover (Preview)                                      |
+| [jYRUjUTwThxDaqaEFx](blurls/jYRUjUTwThxDaqaEFx.json) | Eric Johnson - Cliffs of Dover (Stereo Track)                                 |
 | [tfDDskToBwBTBniSNj](blurls/tfDDskToBwBTBniSNj.json) | EsDeeKid - 4 Raws                                                             |
 | [SEZEDTZwMVIwEygKHz](blurls/SEZEDTZwMVIwEygKHz.json) | EsDeeKid - 4 Raws (Instrumental)                                              |
 | [AzLnetDaxZbLUeetgD](blurls/AzLnetDaxZbLUeetgD.json) | EsDeeKid - 4 Raws (Preview)                                                   |
@@ -1918,6 +1954,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [KJaZkEdSbZzKTBEFxw](blurls/KJaZkEdSbZzKTBEFxw.json) | Lamb of God - Into Oblivion (Instrumental)                                    |
 | [HccAxMQJmKwPyeEZIs](blurls/HccAxMQJmKwPyeEZIs.json) | Lamb of God - Into Oblivion (Preview)                                         |
 | [vTDYFJApBtoshenkdq](blurls/vTDYFJApBtoshenkdq.json) | Lamb of God - Into Oblivion (Stereo Track)                                    |
+| [PucAPZAAeymLRALJra](blurls/PucAPZAAeymLRALJra.json) | Lamb of God - Laid to Rest                                                    |
+| [tKUFYpnmFYkmfRwnJT](blurls/tKUFYpnmFYkmfRwnJT.json) | Lamb of God - Laid to Rest (Instrumental)                                     |
+| [TNYXfYcOtJPvVRKVHj](blurls/TNYXfYcOtJPvVRKVHj.json) | Lamb of God - Laid to Rest (Preview)                                          |
+| [BuNjFYFZErjbiseKju](blurls/BuNjFYFZErjbiseKju.json) | Lamb of God - Laid to Rest (Stereo Track)                                     |
 | [zmZdgTsVRlMixlemOd](blurls/zmZdgTsVRlMixlemOd.json) | Latto - Big Energy                                                            |
 | [jzgIYwnKFpxRABoqAU](blurls/jzgIYwnKFpxRABoqAU.json) | Latto - Big Energy (Instrumental)                                             |
 | [spfNvDjeujyZSdtlMX](blurls/spfNvDjeujyZSdtlMX.json) | Latto - Big Energy (Preview)                                                  |
@@ -2151,6 +2191,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [KbkDAoIXvrBSwawTTx](blurls/KbkDAoIXvrBSwawTTx.json) | Masked Wolf - Astronaut In The Ocean (Instrumental)                           |
 | [ihMVSkpqzXlyBUxvVc](blurls/ihMVSkpqzXlyBUxvVc.json) | Masked Wolf - Astronaut In The Ocean (Preview)                                |
 | [FfMSGKvqihXbUaLCnn](blurls/FfMSGKvqihXbUaLCnn.json) | Masked Wolf - Astronaut In The Ocean (Stereo Track)                           |
+| [YpNFAsehWfErQZYuPQ](blurls/YpNFAsehWfErQZYuPQ.json) | Megadeth - Hangar 18                                                          |
+| [hwhvdVXiVCfOzSNjyJ](blurls/hwhvdVXiVCfOzSNjyJ.json) | Megadeth - Hangar 18 (Instrumental)                                           |
+| [ZUuTCkLdpKanPXHXWj](blurls/ZUuTCkLdpKanPXHXWj.json) | Megadeth - Hangar 18 (Preview)                                                |
+| [llZlJMzBtByxorHQgg](blurls/llZlJMzBtByxorHQgg.json) | Megadeth - Hangar 18 (Stereo Track)                                           |
 | [SbXZiPWySrRquUuPXH](blurls/SbXZiPWySrRquUuPXH.json) | Megan Thee Stallion - Savage                                                  |
 | [KzgZJpSZKhJDdaDsze](blurls/KzgZJpSZKhJDdaDsze.json) | Megan Thee Stallion - Savage (Instrumental)                                   |
 | [FKNzqhvOkCAXjZihZx](blurls/FKNzqhvOkCAXjZihZx.json) | Megan Thee Stallion - Savage (Preview)                                        |
@@ -2431,6 +2475,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [XJtYAtRxpfYzwmLyKC](blurls/XJtYAtRxpfYzwmLyKC.json) | Outkast - Hey Ya! (Instrumental)                                              |
 | [GqaLhMxftUndEdlWRG](blurls/GqaLhMxftUndEdlWRG.json) | Outkast - Hey Ya! (Preview)                                                   |
 | [THHsTcEIhMPqdKZxcM](blurls/THHsTcEIhMPqdKZxcM.json) | Outkast - Hey Ya! (Stereo Track)                                              |
+| [PzNfYlpxHgREoElfPh](blurls/PzNfYlpxHgREoElfPh.json) | Ozzy Osbourne - Crazy Train                                                   |
+| [CIsgahrZSaxgNdXUPH](blurls/CIsgahrZSaxgNdXUPH.json) | Ozzy Osbourne - Crazy Train (Instrumental)                                    |
+| [vwzKFHQSEZDluoJxxF](blurls/vwzKFHQSEZDluoJxxF.json) | Ozzy Osbourne - Crazy Train (Preview)                                         |
+| [yejsSDzhLtXveaEfYB](blurls/yejsSDzhLtXveaEfYB.json) | Ozzy Osbourne - Crazy Train (Stereo Track)                                    |
 | [aKCpBJfDAMofyKgNaF](blurls/aKCpBJfDAMofyKgNaF.json) | P!nk - So What                                                                |
 | [VVQYmrqOasgqpfavSX](blurls/VVQYmrqOasgqpfavSX.json) | P!nk - So What (Instrumental)                                                 |
 | [RHoPodddhErJGKVBEJ](blurls/RHoPodddhErJGKVBEJ.json) | P!nk - So What (Preview)                                                      |
@@ -2443,6 +2491,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [TbImspiBJWSvOzjhNw](blurls/TbImspiBJWSvOzjhNw.json) | Panic! At The Disco - I Write Sins Not Tragedies (Instrumental)               |
 | [zFYiQHvXXdvTAizOtg](blurls/zFYiQHvXXdvTAizOtg.json) | Panic! At The Disco - I Write Sins Not Tragedies (Preview)                    |
 | [DGrzHQuOCTAYiqmLtO](blurls/DGrzHQuOCTAYiqmLtO.json) | Panic! At The Disco - I Write Sins Not Tragedies (Stereo Track)               |
+| [wGCCiUiEURNYBmiKFG](blurls/wGCCiUiEURNYBmiKFG.json) | Pantera - Cowboys from Hell                                                   |
+| [KlbxGAimIUAzUKrVSR](blurls/KlbxGAimIUAzUKrVSR.json) | Pantera - Cowboys from Hell (Instrumental)                                    |
+| [jnUQcdeUmxvlVODvza](blurls/jnUQcdeUmxvlVODvza.json) | Pantera - Cowboys from Hell (Preview)                                         |
+| [cxgyEFItddEMfICOqK](blurls/cxgyEFItddEMfICOqK.json) | Pantera - Cowboys from Hell (Stereo Track)                                    |
 | [oAppDYMxjkXnQWZfam](blurls/oAppDYMxjkXnQWZfam.json) | Papa Roach - Last Resort (2020)                                               |
 | [UhhNWaYajQRCKiVWjW](blurls/UhhNWaYajQRCKiVWjW.json) | Papa Roach - Last Resort (2020) (Instrumental)                                |
 | [bqQrpJzrTXVVTfJlVD](blurls/bqQrpJzrTXVVTfJlVD.json) | Papa Roach - Last Resort (2020) (Preview)                                     |
@@ -2527,10 +2579,22 @@ Jam Track Audio Data from Fortnite Festival.
 | [FaQttPTecFEZWIZtan](blurls/FaQttPTecFEZWIZtan.json) | Post Malone - Circles (Instrumental)                                          |
 | [fjBrrlrKKoZerTkXCv](blurls/fjBrrlrKKoZerTkXCv.json) | Post Malone - Circles (Preview)                                               |
 | [zdyvNgTlrCRjaQcZbS](blurls/zdyvNgTlrCRjaQcZbS.json) | Post Malone - Circles (Stereo Track)                                          |
+| [jtfXamvhOKRYzMwxdd](blurls/jtfXamvhOKRYzMwxdd.json) | Post Malone - Wow.                                                            |
+| [bOtjlgZjPMjCgHJxtw](blurls/bOtjlgZjPMjCgHJxtw.json) | Post Malone - Wow. (Instrumental)                                             |
+| [sqLzqxLjNMPavuzsBg](blurls/sqLzqxLjNMPavuzsBg.json) | Post Malone - Wow. (Preview)                                                  |
+| [QzMYvQUvbyvIfPaixc](blurls/QzMYvQUvbyvIfPaixc.json) | Post Malone - Wow. (Stereo Track)                                             |
+| [WCmkZVpNEuYMGyXeET](blurls/WCmkZVpNEuYMGyXeET.json) | Post Malone ft. 21 Savage - rockstar                                          |
+| [UvectwVcaFSeBGlECa](blurls/UvectwVcaFSeBGlECa.json) | Post Malone ft. 21 Savage - rockstar (Instrumental)                           |
+| [DZHexfiddMNiNBKRaf](blurls/DZHexfiddMNiNBKRaf.json) | Post Malone ft. 21 Savage - rockstar (Preview)                                |
+| [wGnRIUvqvcEmTHxzKL](blurls/wGnRIUvqvcEmTHxzKL.json) | Post Malone ft. 21 Savage - rockstar (Stereo Track)                           |
 | [ITshznCQqsBbaFoZhx](blurls/ITshznCQqsBbaFoZhx.json) | Post Malone ft. Morgan Wallen - I Had Some Help                               |
 | [trftoFMnalQDzpbled](blurls/trftoFMnalQDzpbled.json) | Post Malone ft. Morgan Wallen - I Had Some Help (Instrumental)                |
 | [uwOZpwtBVMwqQzfvNf](blurls/uwOZpwtBVMwqQzfvNf.json) | Post Malone ft. Morgan Wallen - I Had Some Help (Preview)                     |
 | [qPBQpHxJPxaVxwvEew](blurls/qPBQpHxJPxaVxwvEew.json) | Post Malone ft. Morgan Wallen - I Had Some Help (Stereo Track)                |
+| [htTLHtJgmMfBzVYuyd](blurls/htTLHtJgmMfBzVYuyd.json) | Post Malone ft. Quavo - Congratulations                                       |
+| [hLpZzxaLwCSmOLFoRz](blurls/hLpZzxaLwCSmOLFoRz.json) | Post Malone ft. Quavo - Congratulations (Instrumental)                        |
+| [GRzsScTbQIKIXHxZcU](blurls/GRzsScTbQIKIXHxZcU.json) | Post Malone ft. Quavo - Congratulations (Preview)                             |
+| [IEMiicvEKjaOlcdbvJ](blurls/IEMiicvEKjaOlcdbvJ.json) | Post Malone ft. Quavo - Congratulations (Stereo Track)                        |
 | [OAPbWRgmYfOunTpCVm](blurls/OAPbWRgmYfOunTpCVm.json) | Post Malone w/ Swae Lee - Sunflower - Spider-Man: Into the Spider-Verse       |
 | [zxPvQneZcjfUqwfbYw](blurls/zxPvQneZcjfUqwfbYw.json) | Post Malone w/ Swae Lee - Sunflower - Spider-Man: Into the Spider-Verse (Instrumental) |
 | [bqCbnoRcRFlzeLKXGJ](blurls/bqCbnoRcRFlzeLKXGJ.json) | Post Malone w/ Swae Lee - Sunflower - Spider-Man: Into the Spider-Verse (Preview) |
@@ -2755,6 +2819,14 @@ Jam Track Audio Data from Fortnite Festival.
 | [waEOGMsucIdkGPRKAz](blurls/waEOGMsucIdkGPRKAz.json) | Shawn Mendes - Stitches (Instrumental)                                        |
 | [dSfUlfmAsRSlcVhKZR](blurls/dSfUlfmAsRSlcVhKZR.json) | Shawn Mendes - Stitches (Preview)                                             |
 | [bPSqEVobOpuGGEztkG](blurls/bPSqEVobOpuGGEztkG.json) | Shawn Mendes - Stitches (Stereo Track)                                        |
+| [EYHEFzSrOKiOakUfxX](blurls/EYHEFzSrOKiOakUfxX.json) | Shirakami Fubuki - KONKON Beats (白上フブキ)                                   |
+| [LppfZNfsNvTwbGTQhB](blurls/LppfZNfsNvTwbGTQhB.json) | Shirakami Fubuki - KONKON Beats (白上フブキ) (Instrumental)                    |
+| [jlPZEjagJwHGMquRRs](blurls/jlPZEjagJwHGMquRRs.json) | Shirakami Fubuki - KONKON Beats (白上フブキ) (Preview)                         |
+| [QCpuifQDTntAKdQHkw](blurls/QCpuifQDTntAKdQHkw.json) | Shirakami Fubuki - KONKON Beats (白上フブキ) (Stereo Track)                    |
+| [QEGWkzSvNsTYfEcBPS](blurls/QEGWkzSvNsTYfEcBPS.json) | Shirakami Fubuki - Say! Fanfare! (ファンファーレ!/白上フブキ {オリジナル曲})      |
+| [huyCLdRBtiVJIbPsDm](blurls/huyCLdRBtiVJIbPsDm.json) | Shirakami Fubuki - Say! Fanfare! (ファンファーレ!/白上フブキ {オリジナル曲}) (Instrumental) |
+| [XxPvEzVNLyYNXNTJnI](blurls/XxPvEzVNLyYNXNTJnI.json) | Shirakami Fubuki - Say! Fanfare! (ファンファーレ!/白上フブキ {オリジナル曲}) (Preview) |
+| [ALnZYnTCAJtXnOTkrI](blurls/ALnZYnTCAJtXnOTkrI.json) | Shirakami Fubuki - Say! Fanfare! (ファンファーレ!/白上フブキ {オリジナル曲}) (Stereo Track) |
 | [QrdvnWBceseKtoandr](blurls/QrdvnWBceseKtoandr.json) | Shop Boyz - Party Like A Rock Star                                            |
 | [TxbhlfevfZhJhYIpSv](blurls/TxbhlfevfZhJhYIpSv.json) | Shop Boyz - Party Like A Rock Star (Instrumental)                             |
 | [bXLRqsATSyAQpLnZrD](blurls/bXLRqsATSyAQpLnZrD.json) | Shop Boyz - Party Like A Rock Star (Preview)                                  |
@@ -2843,6 +2915,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [fAWpecuxoWiNMpFhbF](blurls/fAWpecuxoWiNMpFhbF.json) | STELLA LEFTY - Boston (Instrumental)                                          |
 | [DmUtuGKOEDCasYkRwm](blurls/DmUtuGKOEDCasYkRwm.json) | STELLA LEFTY - Boston (Preview)                                               |
 | [mFhmfbxqCRbdbHYaLu](blurls/mFhmfbxqCRbdbHYaLu.json) | STELLA LEFTY - Boston (Stereo Track)                                          |
+| [jOMkCfXKgLCpzcLehM](blurls/jOMkCfXKgLCpzcLehM.json) | Stevie Ray Vaughan - Texas Flood                                              |
+| [yrZZEpAwOJFRQdKfUg](blurls/yrZZEpAwOJFRQdKfUg.json) | Stevie Ray Vaughan - Texas Flood (Instrumental)                               |
+| [kfUdCicaBVTFiCpWBp](blurls/kfUdCicaBVTFiCpWBp.json) | Stevie Ray Vaughan - Texas Flood (Preview)                                    |
+| [tYPvaXFqQXceLubzab](blurls/tYPvaXFqQXceLubzab.json) | Stevie Ray Vaughan - Texas Flood (Stereo Track)                               |
 | [NrDJmHLuuwhSsdwmUr](blurls/NrDJmHLuuwhSsdwmUr.json) | Stone Temple Pilots - Interstate Love Song                                    |
 | [hlJUstzlEvaoauRwtv](blurls/hlJUstzlEvaoauRwtv.json) | Stone Temple Pilots - Interstate Love Song (Preview)                          |
 | [hzHLWeOQXPjzOepVYc](blurls/hzHLWeOQXPjzOepVYc.json) | Stone Temple Pilots - Interstate Love Song (Stereo Track)                     |
@@ -3150,6 +3226,14 @@ Jam Track Audio Data from Fortnite Festival.
 | [FPPUbEsPkEGzuldrrq](blurls/FPPUbEsPkEGzuldrrq.json) | U2 - With Or Without You (Instrumental)                                       |
 | [apmIYJTdGWespJIAEf](blurls/apmIYJTdGWespJIAEf.json) | U2 - With Or Without You (Preview)                                            |
 | [KweszECSXWsgLsjgFZ](blurls/KweszECSXWsgLsjgFZ.json) | U2 - With Or Without You (Stereo Track)                                       |
+| [UYVUagkQeDJUCaasZU](blurls/UYVUagkQeDJUCaasZU.json) | Usada Pekora - PEKORANDOMBRAIN! (ぺこらんだむぶれいん！{ホロライブ/兎田ぺこら})   |
+| [gXXzXRVsufbsAazQpD](blurls/gXXzXRVsufbsAazQpD.json) | Usada Pekora - PEKORANDOMBRAIN! (ぺこらんだむぶれいん！{ホロライブ/兎田ぺこら}) (Instrumental) |
+| [hbqMlvqYkgSMGZQrHj](blurls/hbqMlvqYkgSMGZQrHj.json) | Usada Pekora - PEKORANDOMBRAIN! (ぺこらんだむぶれいん！{ホロライブ/兎田ぺこら}) (Preview) |
+| [CNIssmgnYNhlnxKpFH](blurls/CNIssmgnYNhlnxKpFH.json) | Usada Pekora - PEKORANDOMBRAIN! (ぺこらんだむぶれいん！{ホロライブ/兎田ぺこら}) (Stereo Track) |
+| [GOwSukjGpVgLrivOHt](blurls/GOwSukjGpVgLrivOHt.json) | Usada Pekora - Saikyo Megami (最強女神†ウーサペコラ)                            |
+| [LYwlauDPUzaiejMSSV](blurls/LYwlauDPUzaiejMSSV.json) | Usada Pekora - Saikyo Megami (最強女神†ウーサペコラ) (Instrumental)             |
+| [DpjOYWfQBPPMTDUUUp](blurls/DpjOYWfQBPPMTDUUUp.json) | Usada Pekora - Saikyo Megami (最強女神†ウーサペコラ) (Preview)                  |
+| [FbbkaSGPxcBdDoDmIx](blurls/FbbkaSGPxcBdDoDmIx.json) | Usada Pekora - Saikyo Megami (最強女神†ウーサペコラ) (Stereo Track)             |
 | [eaZaHcmuHzHMKnNoul](blurls/eaZaHcmuHzHMKnNoul.json) | Vanessa Carlton - A Thousand Miles                                            |
 | [OIvfFNvtOkstaUcSGu](blurls/OIvfFNvtOkstaUcSGu.json) | Vanessa Carlton - A Thousand Miles (Instrumental)                             |
 | [gQVLLqKMyKnYpUulBo](blurls/gQVLLqKMyKnYpUulBo.json) | Vanessa Carlton - A Thousand Miles (Preview)                                  |

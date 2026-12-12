@@ -10,6 +10,10 @@ MOTD Video Content from PRM Service or FortniteContent.
 
 | VUID | Description                |
 | :-------- | :------------------------- |
+| [FeIHVeiJTmvyvPiqvZ](blurls/FeIHVeiJTmvyvPiqvZ.json) | Winterfest 2026 Cinematic Trailer |
+| [hhibxhNJSHhfBELHaj](blurls/hhibxhNJSHhfBELHaj.json) | Fortnite Infinite Season 1 Explanation |
+| [kpvspslnGwEozswaul](blurls/kpvspslnGwEozswaul.json) | Battle Royale First Person Trailer |
+| [vpbSPHdhfGkraOVxdI](blurls/vpbSPHdhfGkraOVxdI.json) | Fortnite Infinite Season 1 Trailer |
 | [TsNoLaGGxPBYEemNdK](blurls/TsNoLaGGxPBYEemNdK.json) | Out Of Time Event Teaser Trailer |
 | [qxXXyBGbOYMzHSSzCI](blurls/qxXXyBGbOYMzHSSzCI.json) | Fortnite Crew Benefits December 2025 |
 | [FQuvELWRPCgZxlhzIM](blurls/FQuvELWRPCgZxlhzIM.json) | Fortnite: Treasure Hunters Week 3 - Hatsune Miku & Kasane Teto |

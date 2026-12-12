@@ -116,3 +116,6 @@ Seasonal Trailer Video Content, found in either the Career Tab or First Time Sta
 | [hHONWKqHVpSYIgPBMm](blurls/hHONWKqHVpSYIgPBMm.json) | Chapter 7 Season 4: Fortnite x Hazbin Hotel Trailer |
 | [XhGNJglcfBCnFeKccQ](blurls/XhGNJglcfBCnFeKccQ.json) | Chapter 7 Mini Season Season 1: Treasure Hunters Trailer |
 | [ohyxVkcNZPEWAXdJWu](blurls/ohyxVkcNZPEWAXdJWu.json) | Chapter 7 Mini Season Season 1: Out Of Time Event Teaser Trailer |
+| [TEIJWCmthwCPbfRCao](blurls/TEIJWCmthwCPbfRCao.json) | Chapter 8 Season 1: Infinite Season Trailer |
+| [EZjsZVVazSPFtcXcvu](blurls/EZjsZVVazSPFtcXcvu.json) | Chapter 8 Season 1: LEGO Fortnite Doctor Doom Takeover |
+| [BfzCYmXsabepgPzueY](blurls/BfzCYmXsabepgPzueY.json) | Chapter 8 Season 1: Fortnite x Post Malone Trailer |

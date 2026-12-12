@@ -3,6 +3,7 @@
 ## List of VUIDs
 
 Radio Stations used In-Game when inside Vehicles.
+This category will likely no longer be updated due to this system being deprecated now.
 
 ## Content
 

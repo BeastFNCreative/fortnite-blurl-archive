@@ -110,9 +110,12 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [MYPiLEMnlcEoZidMuU](blurls/MYPiLEMnlcEoZidMuU.json) | Media Streaming Radio Unlicensed VUID V2                                                             |
 | [PTLmbduIlPXGQSyQgF](blurls/PTLmbduIlPXGQSyQgF.json) | Media Streaming Radio Unlicensed VUID V3                                                             |
 | [ERRsjRLNeCwCWlcMfn](blurls/ERRsjRLNeCwCWlcMfn.json) | Media Streaming Radio Unlicensed VUID V4                                                             |
-| [zvQuSNCIqYMGgFljiM](blurls/zvQuSNCIqYMGgFljiM.json) | Mobile Shooting Tutorial Unused Video 1                                                              |
-| [AMzqULFVDUKJFmWtxq](blurls/AMzqULFVDUKJFmWtxq.json) | Mobile Shooting Tutorial Unused Video 2                                                              |
-| [cdItBLrFXpWRXScwuc](blurls/cdItBLrFXpWRXScwuc.json) | Mobile Shooting Tutorial Unused Video 3                                                              |
+| [RJJdCpgQTFZzKyECcS](blurls/RJJdCpgQTFZzKyECcS.json) | Mobile Shooting Tutorial Unused Video (Alt Shoot)                                                    |
+| [zvQuSNCIqYMGgFljiM](blurls/zvQuSNCIqYMGgFljiM.json) | Mobile Shooting Tutorial Unused Video (Auto Shoot)                                                   |
+| [cdItBLrFXpWRXScwuc](blurls/cdItBLrFXpWRXScwuc.json) | Mobile Shooting Tutorial Unused Video (Fire Button to Shoot)                                         |
+| [AMzqULFVDUKJFmWtxq](blurls/AMzqULFVDUKJFmWtxq.json) | Mobile Shooting Tutorial Unused Video (Tap to Shoot)                                                 |
+| [HFKekR72xAsBXZeSdrrE1B](blurls/HFKekR72xAsBXZeSdrrE1B.json) | Out Of Time Event: Aftermath Cinematic                                                       |
+| [gADkEB4FlB6vvvwQcELYmc](blurls/gADkEB4FlB6vvvwQcELYmc.json) | Out Of Time Event: Fortnite Infinite Season 1 Trailer                                        |
 | [yZCScFFPeBHXNMtusu](blurls/yZCScFFPeBHXNMtusu.json) | Picture-in-Picture Bouncing Llama Placeholder                                                        |
 | [CQHiUBeIAlYGpheYEx](blurls/CQHiUBeIAlYGpheYEx.json) | Placeholder for Unused Simpsons TV Video                                                             |
 | [JyzYsYnJwAqfHteptR](blurls/JyzYsYnJwAqfHteptR.json) | Placeholder for Sidekick How To Video                                                                |
@@ -127,7 +130,7 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [jdowniYVhDGgZLYhgm](blurls/jdowniYVhDGgZLYhgm.json) | Remix The Prelude: Pre-Event Music                                                                   |
 | [XXCKxHvovCXUnzJkZY](blurls/XXCKxHvovCXUnzJkZY.json) | Remix The Prelude: Full Event Replay at Risky                                                        |
 | [qpvkhEDcVqkgDwKteF](blurls/qpvkhEDcVqkgDwKteF.json) | Remix The Prelude: Remix Combined Trailer                                                            |
-| [shortnite_combined](blurls/shortnite_combined.json) | Short Nite is back!: Combined Version                                                               |
+| [shortnite_combined](blurls/shortnite_combined.json) | Short Nite is back!: Combined Version                                                                |
 | [xAVKwPTWFECnYjvJGc](blurls/xAVKwPTWFECnYjvJGc.json) | Simple Build UI Video: Console & PC                                                                  |
 | [UgMObThICTZRJhaHFh](blurls/UgMObThICTZRJhaHFh.json) | Simple Build UI Video: Mobile                                                                        |
 | [jFsphMAUYxOHgIEHsB](blurls/jFsphMAUYxOHgIEHsB.json) | Simple Edit UI Video: Console & PC                                                                   |
