@@ -10,6 +10,7 @@ MOTD Video Content from PRM Service or FortniteContent.
 
 | VUID | Description                |
 | :-------- | :------------------------- |
+| [sHHcTQaBQwcHLGoxgd](blurls/sHHcTQaBQwcHLGoxgd.json) | Fortnite x Avengers Doomsday Reload Trailer |
 | [KCNJClSgfjIdRxpkkV](blurls/KCNJClSgfjIdRxpkkV.json) | Fortnite x Avengers Doomsday Promo |
 | [GGtYNwxiBqMiJDBdrS](blurls/GGtYNwxiBqMiJDBdrS.json) | Fortnite x Avengers Doomsday Promo (MOTD Background) |
 | [FeIHVeiJTmvyvPiqvZ](blurls/FeIHVeiJTmvyvPiqvZ.json) | Winterfest 2026 Cinematic Trailer |
