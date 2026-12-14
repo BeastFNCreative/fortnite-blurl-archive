@@ -119,3 +119,4 @@ Seasonal Trailer Video Content, found in either the Career Tab or First Time Sta
 | [TEIJWCmthwCPbfRCao](blurls/TEIJWCmthwCPbfRCao.json) | Chapter 8 Season 1: Infinite Season Trailer |
 | [EZjsZVVazSPFtcXcvu](blurls/EZjsZVVazSPFtcXcvu.json) | Chapter 8 Season 1: LEGO Fortnite Doctor Doom Takeover |
 | [BfzCYmXsabepgPzueY](blurls/BfzCYmXsabepgPzueY.json) | Chapter 8 Season 1: Fortnite x Post Malone Trailer |
+| [hPxJBxpZKxMeZOmRwO](blurls/hPxJBxpZKxMeZOmRwO.json) | Chapter 8 Season 1: Fortnite x Kung Fu Panda Trailer |

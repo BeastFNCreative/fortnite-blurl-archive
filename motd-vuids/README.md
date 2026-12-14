@@ -10,6 +10,8 @@ MOTD Video Content from PRM Service or FortniteContent.
 
 | VUID | Description                |
 | :-------- | :------------------------- |
+| [KCNJClSgfjIdRxpkkV](blurls/KCNJClSgfjIdRxpkkV.json) | Fortnite x Avengers Doomsday Promo |
+| [GGtYNwxiBqMiJDBdrS](blurls/GGtYNwxiBqMiJDBdrS.json) | Fortnite x Avengers Doomsday Promo (MOTD Background) |
 | [FeIHVeiJTmvyvPiqvZ](blurls/FeIHVeiJTmvyvPiqvZ.json) | Winterfest 2026 Cinematic Trailer |
 | [hhibxhNJSHhfBELHaj](blurls/hhibxhNJSHhfBELHaj.json) | Fortnite Infinite Season 1 Explanation |
 | [kpvspslnGwEozswaul](blurls/kpvspslnGwEozswaul.json) | Battle Royale First Person Trailer |
