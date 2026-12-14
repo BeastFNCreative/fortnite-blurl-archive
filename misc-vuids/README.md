@@ -70,6 +70,7 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [yGTGdmwTacaFtZpmhy](blurls/yGTGdmwTacaFtZpmhy.json) | Fortnite - Treasure Hunters: Teaser Day 7 Voiceline 3                                                |
 | [DlwFQPWSJBfgLATnXG](blurls/DlwFQPWSJBfgLATnXG.json) | Fortnite - Treasure Hunters: Teaser Day 7 Voiceline 4                                                |
 | [mtoUrQNyyOxEIWwkKb](blurls/mtoUrQNyyOxEIWwkKb.json) | Fortnite - Treasure Hunters: Teaser Day 7 Voiceline 5                                                |
+| [TQjBNyyCwmqnighZmD](blurls/TQjBNyyCwmqnighZmD.json) | Fortnite x Avengers Doomsday Teaser                                                                  |
 | [VOssCiYipSOlQlRqCz](blurls/VOssCiYipSOlQlRqCz.json) | Fortnite x The Simpsons: Week 1 Animated Short: Apocalypse D'Oh Part 1                               |
 | [nxCwVvfizOLduoZWop](blurls/nxCwVvfizOLduoZWop.json) | Fortnite x The Simpsons: Week 2 Animated Short: Apocalypse D'Oh Part 2 (Unused)                      |
 | [WkHMpshFmdIrAetsaZ](blurls/WkHMpshFmdIrAetsaZ.json) | Fortnite x The Simpsons: Week 2 Animated Short: Sugar High Part 1                                    |
