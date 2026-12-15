@@ -58,6 +58,8 @@ The Stream File Path Structure has to follow a Epic Uploaded Video Structure, no
 | [TmspZBuurWGUxdzbkg](blurls/TmspZBuurWGUxdzbkg.json) | playlist_pilgrimquickplay: Festival Main Stage (Snoop Dogg Season) |
 | [haepYVCDrJtHuUQvir](blurls/haepYVCDrJtHuUQvir.json) | playlist_pilgrimquickplay_setlist: Festival Main Stage (Placeholder Video for Sabrina Carpenter) |
 | [pOQbjpyNSnZNptoned](blurls/pOQbjpyNSnZNptoned.json) | playlist_playgroundv2: Creative |
+| [cUlFVHFqvtukVpwpjz](blurls/cUlFVHFqvtukVpwpjz.json) | playlist_playgroundv2: Creative (v2) |
+| [njRjudYqznhFufxMsb](blurls/njRjudYqznhFufxMsb.json) | playlist_playgroundv2: Creative (v2 - Hero Row Version) |
 | [QljBuQXFYaplYHblAR](blurls/QljBuQXFYaplYHblAR.json) | playlist_respawn_24_alt: Team Rumble (v1) |
 | [WHmwwZAdipOxCMotML](blurls/WHmwwZAdipOxCMotML.json) | playlist_sprout: LEGO Fortnite: Brick Life |
 | [QJehWpCvFetVhkVXxL](blurls/QJehWpCvFetVhkVXxL.json) | playlist_sprout: LEGO Fortnite: Brick Life (v2 No Blast-URL Yet) |
