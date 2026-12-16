@@ -303,6 +303,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [zNNonHkgAbTsPsrnNN](blurls/zNNonHkgAbTsPsrnNN.json) | Bigger Story Music - Mister Papi (Instrumental)                               |
 | [cEoULJpeILpOPwydBQ](blurls/cEoULJpeILpOPwydBQ.json) | Bigger Story Music - Mister Papi (Preview)                                    |
 | [xKeoyDuPjHoJQBklaJ](blurls/xKeoyDuPjHoJQBklaJ.json) | Bigger Story Music - Mister Papi (Stereo Track)                               |
+| [ottPwywzUhGOorPBqD](blurls/ottPwywzUhGOorPBqD.json) | Bigger Story Music - Naughty List                                             |
+| [zwaNbkgeYkGPgXJoEd](blurls/zwaNbkgeYkGPgXJoEd.json) | Bigger Story Music - Naughty List (Instrumental)                              |
+| [YyypfDEwpckRjbVoJJ](blurls/YyypfDEwpckRjbVoJJ.json) | Bigger Story Music - Naughty List (Preview)                                   |
+| [ezMoyImlKrUOtuoKPO](blurls/ezMoyImlKrUOtuoKPO.json) | Bigger Story Music - Naughty List (Stereo Track)                              |
 | [FuoXXkcDMFbOiEebrz](blurls/FuoXXkcDMFbOiEebrz.json) | Billie Eilish - all the good girls go to hell                                 |
 | [FRXnQeylXusTPfKcJe](blurls/FRXnQeylXusTPfKcJe.json) | Billie Eilish - all the good girls go to hell (Instrumental)                  |
 | [giDeXpQiAMldVggAeN](blurls/giDeXpQiAMldVggAeN.json) | Billie Eilish - all the good girls go to hell (Preview)                       |
@@ -489,6 +493,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [qdjqZTWXRUkyEpLAWr](blurls/qdjqZTWXRUkyEpLAWr.json) | Coheed and Cambria - Welcome Home (Instrumental)                              |
 | [kHPovqyCRwJxWdCCZi](blurls/kHPovqyCRwJxWdCCZi.json) | Coheed and Cambria - Welcome Home (Preview)                                   |
 | [ErOtYmiIsEhUZhWZcJ](blurls/ErOtYmiIsEhUZhWZcJ.json) | Coheed and Cambria - Welcome Home (Stereo Track)                              |
+| [lHHXgsjAhHLZvaeGGf](blurls/lHHXgsjAhHLZvaeGGf.json) | Coi Leray ft. Lucky Daye - Milk N Cookies                                     |
+| [QckipwlMayQqEgPUuJ](blurls/QckipwlMayQqEgPUuJ.json) | Coi Leray ft. Lucky Daye - Milk N Cookies (Instrumental)                      |
+| [VkpSuEESElyWbzStXk](blurls/VkpSuEESElyWbzStXk.json) | Coi Leray ft. Lucky Daye - Milk N Cookies (Preview)                           |
+| [KPrhkTkcNKZubIlLHL](blurls/KPrhkTkcNKZubIlLHL.json) | Coi Leray ft. Lucky Daye - Milk N Cookies (Stereo Track)                      |
 | [kRfTYKyKiyCpLVsGNL](blurls/kRfTYKyKiyCpLVsGNL.json) | Crash Adams - New Heart                                                       |
 | [JjnWihEXhpFUPJqfpI](blurls/JjnWihEXhpFUPJqfpI.json) | Crash Adams - New Heart (Instrumental)                                        |
 | [agRusdKBihsHHAXhIN](blurls/agRusdKBihsHHAXhIN.json) | Crash Adams - New Heart (Preview)                                             |
@@ -2083,6 +2091,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [CwFULEjkgDsuEuSBWk](blurls/CwFULEjkgDsuEuSBWk.json) | Linkin Park - Up From The Bottom (Instrumental)                               |
 | [tcIeZkTOGwQKNcNFPe](blurls/tcIeZkTOGwQKNcNFPe.json) | Linkin Park - Up From The Bottom (Preview)                                    |
 | [yUeJZyTVuOuNBaBkRO](blurls/yUeJZyTVuOuNBaBkRO.json) | Linkin Park - Up From The Bottom (Stereo Track)                               |
+| [rhbcDPwifmmoECZlNp](blurls/rhbcDPwifmmoECZlNp.json) | Linkin Park - What I've Done                                                  |
+| [rTtUkLnrdOaaghDvhV](blurls/rTtUkLnrdOaaghDvhV.json) | Linkin Park - What I've Done (Instrumental)                                   |
+| [RXtabPSCSgFNMIsZvc](blurls/RXtabPSCSgFNMIsZvc.json) | Linkin Park - What I've Done (Preview)                                        |
+| [OjIaEICDwQomXIAhUv](blurls/OjIaEICDwQomXIAhUv.json) | Linkin Park - What I've Done (Stereo Track)                                   |
 | [lDRFkEvkTPyJFuWuFO](blurls/lDRFkEvkTPyJFuWuFO.json) | LISA - FUTW (Vixi Solo Version)                                               |
 | [sOORSzoBvWFBtGpLUR](blurls/sOORSzoBvWFBtGpLUR.json) | LISA - FUTW (Vixi Solo Version) (Instrumental)                                |
 | [IiEEyvNQzMgtUTsZqF](blurls/IiEEyvNQzMgtUTsZqF.json) | LISA - FUTW (Vixi Solo Version) (Preview)                                     |
