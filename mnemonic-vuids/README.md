@@ -38,8 +38,10 @@ The Stream File Path Structure has to follow a Epic Uploaded Video Structure, no
 | [SKmWFsWGaDWIcISQZd](blurls/SKmWFsWGaDWIcISQZd.json) | experience_br: Battle Royale (Treasure Hunters Week 3: Hatsune Miku & Kasane Teto) |
 | [fiMTqIiuTpUwcQLNGe](blurls/fiMTqIiuTpUwcQLNGe.json) | experience_br: Battle Royale (Treasure Hunters Week 5: Out Of Time Event Teaser) |
 | [kSHPqnxyVlenBdopLm](blurls/kSHPqnxyVlenBdopLm.json) | experience_brotherbouquet: Battle Royale First-Person |
+| [aSKRitFJCPJJlltBUU](blurls/aSKRitFJCPJJlltBUU.json) | experience_brotherbouquet: Winterfest 2026 |
 | [tkILsnSOWcAcXafBUT](blurls/tkILsnSOWcAcXafBUT.json) | experience_reload: Fortnite Reload (Springfield Island) |
 | [emqobJroAzbslxHLYD](blurls/emqobJroAzbslxHLYD.json) | experience_reload: Fortnite Reload (Squid Grounds) |
+| [AWthHRTEjUKFtNCwuj](blurls/AWthHRTEjUKFtNCwuj.json) | experience_reload: Fortnite Reload (Doomsday) |
 | [LXnhkKEjFQvnqgpxJE](blurls/LXnhkKEjFQvnqgpxJE.json) | playlist_fmclubisland: Festival Jam Stage |
 | [lPAAqsIrORbZBsKCiX](blurls/lPAAqsIrORbZBsKCiX.json) | playlist_juno: LEGO Fortnite |
 | [vlFxcxMYwkzwNNKSFf](blurls/vlFxcxMYwkzwNNKSFf.json) | playlist_juno: LEGO Fortnite (Extra VUID) |

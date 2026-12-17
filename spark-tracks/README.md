@@ -823,6 +823,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [vfNSvdYQAzOToNpbGu](blurls/vfNSvdYQAzOToNpbGu.json) | Epic Games - Dance Therapy (Instrumental)                                     |
 | [ToEVHmpxRMBFUoGjfA](blurls/ToEVHmpxRMBFUoGjfA.json) | Epic Games - Dance Therapy (Preview)                                          |
 | [MYfRAfCfaALAYsQNqC](blurls/MYfRAfCfaALAYsQNqC.json) | Epic Games - Dance Therapy (Stereo Track)                                     |
+| [JQzaviEeLIhyNCIjTz](blurls/JQzaviEeLIhyNCIjTz.json) | Epic Games - Deck The Wall                                                    |
+| [gCBsugTbGXlcpyeWeh](blurls/gCBsugTbGXlcpyeWeh.json) | Epic Games - Deck The Wall (Instrumental)                                     |
+| [wRfUkMyZHdGqWPQVEb](blurls/wRfUkMyZHdGqWPQVEb.json) | Epic Games - Deck The Wall (Preview)                                          |
+| [VGxfAWBxoAqlpPGVaD](blurls/VGxfAWBxoAqlpPGVaD.json) | Epic Games - Deck The Wall (Stereo Track)                                     |
 | [tgOZuXyoTWKelgjtKJ](blurls/tgOZuXyoTWKelgjtKJ.json) | Epic Games - Dexting                                                          |
 | [NJZGVnhXnGvlRRpnKE](blurls/NJZGVnhXnGvlRRpnKE.json) | Epic Games - Dexting (Instrumental)                                           |
 | [BbWHLYbeptSpkhXgqh](blurls/BbWHLYbeptSpkhXgqh.json) | Epic Games - Dexting (Preview)                                                |
@@ -2783,6 +2787,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [jDqOgGtRgEjnxzxYzp](blurls/jDqOgGtRgEjnxzxYzp.json) | SAWTOWNE ft. Hatsune Miku - M@GICAL☆CURE! LOVE SHOT! (Instrumental)           |
 | [MAxEtvfQRCRpyqamPM](blurls/MAxEtvfQRCRpyqamPM.json) | SAWTOWNE ft. Hatsune Miku - M@GICAL☆CURE! LOVE SHOT! (Preview)                |
 | [RIvidDmqBGlrGRBmwZ](blurls/RIvidDmqBGlrGRBmwZ.json) | SAWTOWNE ft. Hatsune Miku - M@GICAL☆CURE! LOVE SHOT! (Stereo Track)           |
+| [fvQeRQKeCdFpmWLFNV](blurls/fvQeRQKeCdFpmWLFNV.json) | Scott Silbert - Carol of the Bells                                            |
+| [CFtwLVrHFqbSHOWnSj](blurls/CFtwLVrHFqbSHOWnSj.json) | Scott Silbert - Carol of the Bells (Instrumental)                             |
+| [IcqQvSIzvDmhGRfszy](blurls/IcqQvSIzvDmhGRfszy.json) | Scott Silbert - Carol of the Bells (Preview)                                  |
+| [AbkyHjyNKJXqdcxZmZ](blurls/AbkyHjyNKJXqdcxZmZ.json) | Scott Silbert - Carol of the Bells (Stereo Track)                             |
 | [gdgpdnRwcBXWsWrvWf](blurls/gdgpdnRwcBXWsWrvWf.json) | Sea Shanty - Wellerman                                                        |
 | [sLwErlccmgRUaBtMMU](blurls/sLwErlccmgRUaBtMMU.json) | Sea Shanty - Wellerman (Instrumental)                                         |
 | [qMygOAJQcuWHhNolwg](blurls/qMygOAJQcuWHhNolwg.json) | Sea Shanty - Wellerman (Preview)                                              |
