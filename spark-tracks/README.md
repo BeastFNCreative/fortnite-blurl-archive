@@ -1674,6 +1674,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [zWvJwSPMvdfTyvcsSm](blurls/zWvJwSPMvdfTyvcsSm.json) | Joan Jett & The Blackhearts - I Love Rock N Roll (Instrumental)               |
 | [OVpJdqBcipnNdRXryi](blurls/OVpJdqBcipnNdRXryi.json) | Joan Jett & The Blackhearts - I Love Rock N Roll (Preview)                    |
 | [UAlXCNjeGvHLfLmYtQ](blurls/UAlXCNjeGvHLfLmYtQ.json) | Joan Jett & The Blackhearts - I Love Rock N Roll (Stereo Track)               |
+| [iSNCwhxLGPYcfPybUs](blurls/iSNCwhxLGPYcfPybUs.json) | John Lee - The Four Seasons: Winter (UK Drill Remix)                          |
+| [NizNvJwbJizjEBvbmP](blurls/NizNvJwbJizjEBvbmP.json) | John Lee - The Four Seasons: Winter (UK Drill Remix) (Instrumental)           |
+| [cDnjFCnKKZOMtGnzTg](blurls/cDnjFCnKKZOMtGnzTg.json) | John Lee - The Four Seasons: Winter (UK Drill Remix) (Preview)                |
+| [zbERygdyWfJsqUBdMc](blurls/zbERygdyWfJsqUBdMc.json) | John Lee - The Four Seasons: Winter (UK Drill Remix) (Stereo Track)           |
 | [VjNlpNgDaavDSsSTtJ](blurls/VjNlpNgDaavDSsSTtJ.json) | John Legend - All Of Me (Tiësto's Birthday Treatment Remix)                   |
 | [NjwFhKGUsiJuiBmTtC](blurls/NjwFhKGUsiJuiBmTtC.json) | John Legend - All Of Me (Tiësto's Birthday Treatment Remix) (Instrumental)    |
 | [GqlQlRHNMTHHZcGBXP](blurls/GqlQlRHNMTHHZcGBXP.json) | John Legend - All Of Me (Tiësto's Birthday Treatment Remix) (Preview)         |
@@ -1706,6 +1710,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [aAqtRTMWCmgBdoWKgW](blurls/aAqtRTMWCmgBdoWKgW.json) | Jonas Brothers - Sucker (Instrumental)                                        |
 | [tccfoxUXzLfwXYdzEk](blurls/tccfoxUXzLfwXYdzEk.json) | Jonas Brothers - Sucker (Preview)                                             |
 | [xkZQbOGgLJYbqIzsHm](blurls/xkZQbOGgLJYbqIzsHm.json) | Jonas Brothers - Sucker (Stereo Track)                                        |
+| [xewDWOTpIzBBEieOHE](blurls/xewDWOTpIzBBEieOHE.json) | José Feliciano - Feliz Navidad                                                |
+| [FyXiFhLhtnUrIiPTQn](blurls/FyXiFhLhtnUrIiPTQn.json) | José Feliciano - Feliz Navidad (Instrumental)                                 |
+| [qeVvgAsBeViJxKPZiL](blurls/qeVvgAsBeViJxKPZiL.json) | José Feliciano - Feliz Navidad (Preview)                                      |
+| [fPERbWpaWvRcfMvked](blurls/fPERbWpaWvRcfMvked.json) | José Feliciano - Feliz Navidad (Stereo Track)                                 |
 | [bDmugSyqeUcUIwVeGt](blurls/bDmugSyqeUcUIwVeGt.json) | Joyce Manor - Well, Whatever It Was                                           |
 | [xfVThOhvaBoibBWQEH](blurls/xfVThOhvaBoibBWQEH.json) | Joyce Manor - Well, Whatever It Was (Instrumental)                            |
 | [TfPbYSApBIkjUdsrej](blurls/TfPbYSApBIkjUdsrej.json) | Joyce Manor - Well, Whatever It Was (Preview)                                 |
@@ -3294,6 +3302,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [aWSbSXSHPMAAsnpROc](blurls/aWSbSXSHPMAAsnpROc.json) | Weezer - Undone - The Sweater Song (Instrumental)                             |
 | [yeiLiWAAWMQqXSVHbx](blurls/yeiLiWAAWMQqXSVHbx.json) | Weezer - Undone - The Sweater Song (Preview)                                  |
 | [jqrWCfLjiQfuwrWOYX](blurls/jqrWCfLjiQfuwrWOYX.json) | Weezer - Undone - The Sweater Song (Stereo Track)                             |
+| [KCTMPyDsyTpNPbEWYt](blurls/KCTMPyDsyTpNPbEWYt.json) | Wham! - Last Christmas                                                        |
+| [xcUNvFwyVISEQidUhD](blurls/xcUNvFwyVISEQidUhD.json) | Wham! - Last Christmas (Instrumental)                                         |
+| [pvcsvYHdudMFEWXmlP](blurls/pvcsvYHdudMFEWXmlP.json) | Wham! - Last Christmas (Preview)                                              |
+| [bewVrvDJZTYvsDnuRU](blurls/bewVrvDJZTYvsDnuRU.json) | Wham! - Last Christmas (Stereo Track)                                         |
 | [DQAPlrHVzoOANPCXnh](blurls/DQAPlrHVzoOANPCXnh.json) | WILLOW ft. Travis Barker - t r a n s p a r e n t s o u l                      |
 | [kBdwIoyXcWvggvryfH](blurls/kBdwIoyXcWvggvryfH.json) | WILLOW ft. Travis Barker - t r a n s p a r e n t s o u l (Instrumental)       |
 | [gVjMbCHwjpApEkHNhK](blurls/gVjMbCHwjpApEkHNhK.json) | WILLOW ft. Travis Barker - t r a n s p a r e n t s o u l (Preview)            |
