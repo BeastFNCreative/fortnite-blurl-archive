@@ -1,9 +1,30 @@
-## Fortnite Blurl Archive
-The biggest Epic Games VUID archive for Fortnite
+## fortnite-blurl-archive
 
-- Only contains VUIDs published by Epic Games (doesn't include Discover)
+A Archive of VUIDs (Video IDs) found across Fortnite's History.
+The Archive started in the end of 2020 and is still ongoing
+
+VUIDs are randomly generated strings (usually either 16 or 18 Characters in length) that point to Blast URL files (BLURLs)
+These can be found in many different places, CMS, MOTD, Game Files, Catalog and so much more
+
+This archive excludes any Creator Uploaded VUIDs from Discovery Maps, the only VUIDs that count are ones that fit the following criteria:
+
+- M3U8 and Encrypted
+- MPD
+- MPD and Encrypted
+- M3U8 with non UUID Subfolder
+- M3U8 with a "master_en.m3u8" or "master_en-US.m3u8" Ending
+- Streams with Languages
+- Audio Only
+
+What doesn't fit criteria:
+
+- M3U8 with UUID Subfolder, no language ending and a noticeable quality drop in Stream when played.
+
+>If a VUID you have fits any of this criteria or you are unsure, feel free to DM it to me on Discord : [Discord](https://discord.com/users/593811960529944577)
 
 ## Credits
+
+These people all contributed in some way:
 
 | Name                                                 | Role                                                 |
 | :--------------------------------------------------- | :--------------------------------------------------- |
@@ -39,6 +60,3 @@ The biggest Epic Games VUID archive for Fortnite
 - Joni The Red Fortnite Crew Cinematic (MOTD)
 - Smooth Slide Emote (MOTD)
 - Soundwave Series : Emicida Picture-in-Picture
-
->If there is any Epic Offical VUIDs that you have the ID of, feel free to DM it to me on Discord : [Discord](https://discord.com/users/593811960529944577)
-
