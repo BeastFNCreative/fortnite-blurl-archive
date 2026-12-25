@@ -1,0 +1,11 @@
+{
+    "type": "live",
+    "limits": "Dev=Android*,TotalPhysMem=3500,Res=656|Dev=Android*,Res=368|Res=656",
+    "playlists": [
+        {
+            "type": "master",
+            "language": "en",
+            "url": "https://fortnitewc-ep.akamaized.net/cmaf/live/2014537/12dd3282-988a-4dab-ad3a-21e1261fd3c9/master.m3u8"
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "partysync": false,
+    "type": "live",
+    "limits": "Dev=XboxOne*,Res=648|Dev=Android*,TotalPhysMem=3500,Res=648|Dev=Android*,Res=368|Res=720",
+    "playlists": [
+        {
+            "type": "master",
+            "url": "https://fortnitewc-ep.akamaized.net/cmaf/live/2012407/1d114d0c-b06f-4b22-b82d-014c4f4a867a/master.m3u8",
+            "language": "en",
+            "fps": 60
+        },
+        {
+            "type": "master",
+            "url": "https://fortnitewc-ep.akamaized.net/cmaf/live/2025991/7544d7ba-c90e-4a3a-847b-0b6211ba138a/master.m3u8",
+            "language": "es",
+            "fps": 60
+        },
+        {
+            "type": "master",
+            "url": "https://fortnitewc-ep.akamaized.net/cmaf/live/2025991/7544d7ba-c90e-4a3a-847b-0b6211ba138a/master.m3u8",
+            "language": "es-419",
+            "fps": 60
+        }
+    ]
+}

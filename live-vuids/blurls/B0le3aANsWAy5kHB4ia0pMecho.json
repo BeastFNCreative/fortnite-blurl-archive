@@ -1,0 +1,11 @@
+{
+    "playlists": [
+        {
+            "type": "main",
+            "language": "en",
+            "url": "https://d14gjnssciwiw3.cloudfront.net/out/v1/e976ba9c7c734df2b21dac952d259cd4/index.mpd"
+        }
+    ],
+    "type": "live",
+    "limits": "Dev=Android*,TotalPhysMem=3500,Res=648|Dev=Android*,Res=368|Dev=Windows*,Res=1080|Res=720"
+}

@@ -42,7 +42,9 @@ Seasonal Trailer Video Content, found in either the Career Tab or First Time Sta
 | [LLNXUBznOwPIGZJXAZ](blurls/LLNXUBznOwPIGZJXAZ.json) | Chapter 3 Season 2: Battle Pass Trailer & Cinematic Trailer |
 | [SfMjoBbMAcAGXxZEZJ](blurls/SfMjoBbMAcAGXxZEZJ.json) | Chapter 3 Season 3: Cinematic Trailer |
 | [gEAzptiNCYQfzYSkWz](blurls/gEAzptiNCYQfzYSkWz.json) | Chapter 3 Season 3: Battle Pass Trailer |
+| [HodSVaUlOnZgtpUyqd](blurls/HodSVaUlOnZgtpUyqd.json) | Chapter 3 Season 3: Battle Pass Trailer (W.I.P) |
 | [ssYMfpkhLjQIQoqyiB](blurls/ssYMfpkhLjQIQoqyiB.json) | Chapter 3 Season 3: Battle Pass Trailer & Cinematic Trailer |
+| [ZKRZKlzhkFhnGowUYO](blurls/ZKRZKlzhkFhnGowUYO.json) | Chapter 3 Season 3: Battle Pass Trailer & Cinematic Trailer (W.I.P) |
 | [gtTuMiUfLokTdHnjrr](blurls/gtTuMiUfLokTdHnjrr.json) | Chapter 3 Season 4: Cinematic Trailer |
 | [SeDhOYyVUsuwAVvpKM](blurls/SeDhOYyVUsuwAVvpKM.json) | Chapter 3 Season 4: Battle Pass Trailer |
 | [FvioBPLipuiPcewiaw](blurls/FvioBPLipuiPcewiaw.json) | Chapter 3 Season 4: Battle Pass Trailer & Cinematic Trailer |

@@ -1,0 +1,10 @@
+{
+    "partysync": true,
+    "limits": "Dev=Android*,TotalPhysMem=3500,Res=720|Dev=Android*,Res=368|Res=720",
+    "playlists": [
+        {
+            "type": "master",
+            "url": "https://fortnite-vod.akamaized.net/8to71P40TQY4092T78/814444c6-62ed-44ab-868d-2479cd6bdee8/master_en.m3u8"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "playlists": [
+        {
+            "type": "main",
+            "language": "en",
+            "url": "https://lcdn-usw2-0001.qstv.on.epicgames.com/e0234d1e-e698-482a-93a5-4a9a2d2e5fed/HaYnAanQzByOAQhwkI/master.mpd"
+        },
+        {
+            "type": "statestream",
+            "url": "https://lcdn-usw2-0001.qstv.on.epicgames.com/e0234d1e-e698-482a-93a5-4a9a2d2e5fed/HaYnAanQzByOAQhwkI/playlist.json"
+        }
+    ],
+    "type": "live",
+    "limits": "Dev=Android*,TotalPhysMem=3500,Res=648|Dev=Android*,Res=368|Dev=Switch*,Res=368|Dev=XboxOne_Scorpio*,Res=720|Dev=XboxOne*,Res=504|Res=720"
+}

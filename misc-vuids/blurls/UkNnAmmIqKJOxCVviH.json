@@ -1,0 +1,11 @@
+{
+    "partysync": "true",
+    "limits": "Dev=Android*,TotalPhysMem=3500,Res=656|Dev=Android*,Res=368|Res=656",
+    "playlists": [
+        {
+            "type": "master",
+            "language": "en",
+            "url": "https://fortnite-evod.akamaized.net/UkNnAmmIqKJOxCVviH/4c3dc753-f32d-47d6-bb9f-4bcde57b0887/master.m3u8"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "playlists": [
+        {
+            "type": "master",
+            "language": "en",
+            "url": "https://efortnitewc-ep.akamaized.net/cmaf/live/2014522/3b09481a-0985-415b-b6a5-813403366120/master.m3u8"
+        }
+    ],
+    "type": "live",
+    "limits": "Dev=Android*,TotalPhysMem=3500,Res=648|Dev=Android*,Res=368|Res=720"
+}

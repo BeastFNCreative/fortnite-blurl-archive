@@ -10,6 +10,9 @@ MOTD Video Content from PRM Service or FortniteContent.
 
 | VUID | Description                |
 | :-------- | :------------------------- |
+| [HxiMUWVmkJPALRuQfR](blurls/HxiMUWVmkJPALRuQfR.json) | Serenade's Song Visualizer |
+| [HqRxYilThkGTObaSrB](blurls/HqRxYilThkGTObaSrB.json) | Chapter 6 Season 1 Iron Man Outfit Showcase |
+| [HNOMCaxJdKuUpleUHV](blurls/HNOMCaxJdKuUpleUHV.json) | LEGO Fortnite Expeditions Trailer |
 | [sHHcTQaBQwcHLGoxgd](blurls/sHHcTQaBQwcHLGoxgd.json) | Fortnite x Avengers Doomsday Reload Trailer |
 | [KCNJClSgfjIdRxpkkV](blurls/KCNJClSgfjIdRxpkkV.json) | Fortnite x Avengers Doomsday Promo |
 | [GGtYNwxiBqMiJDBdrS](blurls/GGtYNwxiBqMiJDBdrS.json) | Fortnite x Avengers Doomsday Promo (MOTD Background) |

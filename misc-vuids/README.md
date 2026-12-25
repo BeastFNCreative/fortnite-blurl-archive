@@ -13,7 +13,8 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [sUgspRdIoSnuXYeZ](blurls/sUgspRdIoSnuXYeZ.json)     | Bouncing Llama Placeholder                                                                           |
 | [zVEuFPigBeWeAVTu](blurls/zVEuFPigBeWeAVTu.json)     | Bouncing Llama Placeholder (v1)                                                                      |
 | [8WOS7JultH2n65OhZP](blurls/8WOS7JultH2n65OhZP.json) | Bouncing Llama Placeholder with Movie Qoute Subtitles                                                |
-| [TSrJAuydirPcYVVmcD](blurls/TSrJAuydirPcYVVmcD.json) | Chapter 3 Season 3: Jungle Environment Music                                                        |
+| [UkNnAmmIqKJOxCVviH](blurls/UkNnAmmIqKJOxCVviH.json) | Chapter 1 Season 7: FNCS Clip                                                                        |
+| [TSrJAuydirPcYVVmcD](blurls/TSrJAuydirPcYVVmcD.json) | Chapter 3 Season 3: Jungle Environment Music                                                         |
 | [PMkepprUBhojQwtxFB](blurls/PMkepprUBhojQwtxFB.json) | Chapter 7 Mini Season 1 Teaser: Debug Audio                                                          |
 | [uMgMeHviftMSnWav](blurls/uMgMeHviftMSnWav.json)     | Creative Video Player Base ID                                                                        |
 | [OMgvRuKGFDIczdiawa](blurls/OMgvRuKGFDIczdiawa.json) | Daigo's Spirit Realm Cinematic Reward                                                                |
@@ -31,6 +32,7 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [tKbnGIrZCgaLsywukE](blurls/tKbnGIrZCgaLsywukE.json) | Fracture In-Game Event Video - W.I.P Cinematic Part 2                                                |
 | [CjVNEhZXAuhxosqXtk](blurls/CjVNEhZXAuhxosqXtk.json) | Fracture In-Game Event Video - W.I.P Cinematic Part 3                                                |
 | [LBDBeUuVQFMlqfkmhi](blurls/LBDBeUuVQFMlqfkmhi.json) | Fracture In-Game Event Video - W.I.P Cinematic Part 4                                                |
+| [HbJvGSrTFPBTrKcmgE](blurls/HbJvGSrTFPBTrKcmgE.json) | Fortnite Festival First Time Launch Trailer                                                          |
 | [JoGhGIKTuDbICqHCrm](blurls/JoGhGIKTuDbICqHCrm.json) | Fortnite OG: Season Launch Trailer Placeholder                                                       |
 | [aHQHybaXOPladheyig](blurls/aHQHybaXOPladheyig.json) | Fortnite Ballistic First Time Launch Trailer                                                         |
 | [gMVycBuZDFMJXebCeh](blurls/gMVycBuZDFMJXebCeh.json) | Fortnite: Shattered Event Trailer Cinematic Reward                                                   |
@@ -83,6 +85,7 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [DnwOLUSrzEMnNgmrCP](blurls/DnwOLUSrzEMnNgmrCP.json) | Free Guy Quest Accepted Video - Reboot or revive teammates, or interact with campfires               |
 | [tHogHjSjagGhvfiRTq](blurls/tHogHjSjagGhvfiRTq.json) | Free Guy Quest Accepted Video - Take Melee Damage                                                    |
 | [OQKEUciHAsjakABtVV](blurls/OQKEUciHAsjakABtVV.json) | Free Guy Quest Accepted Video - Talk with any NPC                                                    |
+| [HQsMoRhkkAOnfROAeI](blurls/HQsMoRhkkAOnfROAeI.json) | Free Guy Quest Accepted Video - Unknown Quest (Greenscreen Raw Footage)                              |
 | [hPHAanMpSPPzKssoxo](blurls/hPHAanMpSPPzKssoxo.json) | Free Guy Quest Accepted Video - Use Good Guy emote near opponent                                     |
 | [KLjfNWsdvYvsJndtom](blurls/KLjfNWsdvYvsJndtom.json) | Free Guy Quest Completed Video - Get Hit by a moving vehicle                                         |
 | [JNsqYWdMhsBpxTVIjt](blurls/JNsqYWdMhsBpxTVIjt.json) | Free Guy Quest Completed Video - Place coins around the map                                          |
@@ -98,6 +101,8 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [feNiKDhLUpOfdPglne](blurls/feNiKDhLUpOfdPglne.json) | Free Guy Quest Post-Quest Video 3                                                                    |
 | [nUggtoihncEjZGhmTt](blurls/nUggtoihncEjZGhmTt.json) | Free Guy Quest Post-Quest Video 4                                                                    |
 | [MDGivPFDqtjHhqjTqE](blurls/MDGivPFDqtjHhqjTqE.json) | Free Guy Quest Post-Quest Video 5                                                                    |
+| [HypJBYPlXrTvhjqXCo](blurls/HypJBYPlXrTvhjqXCo.json) | Free Guy Quest Post-Quest Video ? (Greenscreen Raw Footage)                                          |
+| [HmLveHEbtWGoXqcjwQ](blurls/HmLveHEbtWGoXqcjwQ.json) | Internal Epic Games Bug Report: Devices stopped working                                              |
 | [ypJkSJcrKDcUHXfjYA](blurls/ypJkSJcrKDcUHXfjYA.json) | LEGO Fortnite Brick Life: Trailer Test Snippet                                                       |
 | [NpPGqpuRnpvTczuebp](blurls/NpPGqpuRnpvTczuebp.json) | LEGO Fortnite Brick Life: Login Video Galactic Battle                                                |
 | [FADKHHfVQCgeZnyTJp](blurls/FADKHHfVQCgeZnyTJp.json) | LEGO Fortnite Odyssey: Storm King Update                                                             |
@@ -124,6 +129,7 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [NAMfVPLLYJqykofrFu](blurls/NAMfVPLLYJqykofrFu.json) | Rift Tour Tab Background                                                                             |
 | [nKaFcQbEhacuiRdfFD](blurls/nKaFcQbEhacuiRdfFD.json) | Rocket Racing First-Time Launch Video                                                                |
 | [JLuOoiQXZUXVVByOlX](blurls/JLuOoiQXZUXVVByOlX.json) | Rocket Racing First-Time Launch Video (v2)                                                           |
+| [HIQDczwKqWotnmNRyu](blurls/HIQDczwKqWotnmNRyu.json) | Region Test Video: EU                                                                                |
 | [deeISHbvjKgGAlVdXT](blurls/deeISHbvjKgGAlVdXT.json) | Remix The Finale: Juice WRLD - Empty Out Your Pockets Fortnite Music Video                           |
 | [pDmoDzaiZjQEOLcYkG](blurls/pDmoDzaiZjQEOLcYkG.json) | Remix The Finale: Juice WRLD - Empty Out Your Pockets Fortnite Music Video (Alt)                     |
 | [VFdTkuFfIhZqPeueYE](blurls/VFdTkuFfIhZqPeueYE.json) | Remix The Finale: Fortnite OG Teaser                                                                 |
@@ -132,6 +138,7 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [XXCKxHvovCXUnzJkZY](blurls/XXCKxHvovCXUnzJkZY.json) | Remix The Prelude: Full Event Replay at Risky                                                        |
 | [qpvkhEDcVqkgDwKteF](blurls/qpvkhEDcVqkgDwKteF.json) | Remix The Prelude: Remix Combined Trailer                                                            |
 | [shortnite_combined](blurls/shortnite_combined.json) | Short Nite is back!: Combined Version                                                                |
+| [HihXeVOMBEWdgNMZtG](blurls/HihXeVOMBEWdgNMZtG.json) | Short Nite: A Single Life                                                                            |
 | [xAVKwPTWFECnYjvJGc](blurls/xAVKwPTWFECnYjvJGc.json) | Simple Build UI Video: Console & PC                                                                  |
 | [UgMObThICTZRJhaHFh](blurls/UgMObThICTZRJhaHFh.json) | Simple Build UI Video: Mobile                                                                        |
 | [jFsphMAUYxOHgIEHsB](blurls/jFsphMAUYxOHgIEHsB.json) | Simple Edit UI Video: Console & PC                                                                   |
@@ -142,6 +149,7 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [xDsRQcMMMKqpwdMH](blurls/xDsRQcMMMKqpwdMH.json)     | Soundwave Series ft. Tones And I Picture-in-Picture                                                  |
 | [YalEgNELfqgyKbudsZ](blurls/YalEgNELfqgyKbudsZ.json) | Star Wars: Deathstar Sabotage Superman Teaser                                                        |
 | [mgqVosnWnZextUmWii](blurls/mgqVosnWnZextUmWii.json) | Star Wars: 3 Islands Release Trailer                                                                 |
+| [HmQXRLP9NxrTmeA0fI](blurls/HmQXRLP9NxrTmeA0fI.json) | Test Timer with Renegade Raider doing Never Gonna                                                    |
 | [seiVNdBqFpzAGQgf](blurls/seiVNdBqFpzAGQgf.json)     | The Devourer Of Worlds In-Game Event Post-Event Cinematic                                            |
 | [tvkTkDNBGjOayzCFys](blurls/tvkTkDNBGjOayzCFys.json) | The End (Chapter 2) - Event Cinematic                                                                |
 | [mBtYElgTOAKPOgLsaF](blurls/mBtYElgTOAKPOgLsaF.json) | The Kid LAROI's Wild Dreams Concert Picture-in-Picture                                               |
@@ -149,8 +157,12 @@ Miscellaneous VUIDs that don't fit any other category, this ranges from In-Game 
 | [HFgsZtdWinSuoPQXxV](blurls/HFgsZtdWinSuoPQXxV.json) | The Weeknd - Popular (ft. Madonna & Playboi Carti) Music Video Premiere                              |
 | [KkPjaCMkBTnRXQsBri](blurls/KkPjaCMkBTnRXQsBri.json) | TRON Ares Promotional Video for Jam Stage                                                            |
 | [uFzYgecHmrijEqcCAZ](blurls/uFzYgecHmrijEqcCAZ.json) | Unknown (No Blast-URL yet)                                                                           |
+| [HaYnAanQzByOAQhwkI](blurls/HaYnAanQzByOAQhwkI.json) | Unknown Dev Video                                                                                    |
+| [HouMrprKajIerZtyZW](blurls/HouMrprKajIerZtyZW.json) | Unknown Dev Video                                                                                    |
+| [E9w1a26z1wsf2eW4X](blurls/E9w1a26z1wsf2eW4X.json)   | Unknown Dev Video                                                                                    |
 | [kRQErvFysrszMCKhsI](blurls/kRQErvFysrszMCKhsI.json) | Unknown Jam Track                                                                                    |
 | [fvKQKSJTnXkwLNruwQ](blurls/fvKQKSJTnXkwLNruwQ.json) | Unused Most Wanted Poster Video                                                                      |
 | [EUovmsrjZxCuBFkuVI](blurls/EUovmsrjZxCuBFkuVI.json) | Welcome, Our Alien Overlords - Event Cinematic                                                       |
 | [LwftzrskCAwXgBKFzw](blurls/LwftzrskCAwXgBKFzw.json) | Zen Legacy Set Fortnite Crew Trailer                                                                 |
 | [XffIaEhMlAGJEqegoo](blurls/XffIaEhMlAGJEqegoo.json) | Zero Hour Chapter Finale Live Event: Chapter 7 Trailer                                               |
+| [ZBfhlsSgzuxRlIWPuG](blurls/ZBfhlsSgzuxRlIWPuG.json) | Zero Hour Chapter Finale Live Event: Chapter 7 Trailer (W.I.P)                                       |
