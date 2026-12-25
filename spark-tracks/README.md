@@ -87,6 +87,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [rxTaEvaamJyzzveaXa](blurls/rxTaEvaamJyzzveaXa.json) | Afrojack ft. Eva Simmons - Take Over Control (Instrumental)                   |
 | [idAGGdscssAxHNkJEU](blurls/idAGGdscssAxHNkJEU.json) | Afrojack ft. Eva Simmons - Take Over Control (Preview)                        |
 | [yBtxVzCbsFuxPIlAYw](blurls/yBtxVzCbsFuxPIlAYw.json) | Afrojack ft. Eva Simmons - Take Over Control (Stereo Track)                   |
+| [tdmAfDflYiMiazbjYj](blurls/tdmAfDflYiMiazbjYj.json) | AJ Dispirito - The Knife Dance                                                |
+| [CVrlpcAWKOSoqsihBO](blurls/CVrlpcAWKOSoqsihBO.json) | AJ Dispirito - The Knife Dance (Instrumental)                                 |
+| [skvRSEEovXanOHaFIA](blurls/skvRSEEovXanOHaFIA.json) | AJ Dispirito - The Knife Dance (Preview)                                      |
+| [tZTccXLowYYwTttrLu](blurls/tZTccXLowYYwTttrLu.json) | AJ Dispirito - The Knife Dance (Stereo Track)                                 |
 | [OeeUBfFpikNFtxYyja](blurls/OeeUBfFpikNFtxYyja.json) | Alanis Morissette - You Oughta Know                                           |
 | [WwdrtPnuFsAdTGscVE](blurls/WwdrtPnuFsAdTGscVE.json) | Alanis Morissette - You Oughta Know (Instrumental)                            |
 | [dEGKktbkrwlEGLLZOb](blurls/dEGKktbkrwlEGLLZOb.json) | Alanis Morissette - You Oughta Know (Preview)                                 |
@@ -2002,6 +2006,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [kUbnsDNlsLrwMtVtlG](blurls/kUbnsDNlsLrwMtVtlG.json) | LE SSERAFIM - Perfect Night (Instrumental)                                    |
 | [lKDLxaTMXPNbcdUafa](blurls/lKDLxaTMXPNbcdUafa.json) | LE SSERAFIM - Perfect Night (Preview)                                         |
 | [acEfVMGENWWPaTCiZL](blurls/acEfVMGENWWPaTCiZL.json) | LE SSERAFIM - Perfect Night (Stereo Track)                                    |
+| [oJpRegECDJrKNjRaom](blurls/oJpRegECDJrKNjRaom.json) | Liam Vickers - Disassembly Required                                           |
+| [HrfqovYlIcAlGICVCP](blurls/HrfqovYlIcAlGICVCP.json) | Liam Vickers - Disassembly Required (Instrumental)                            |
+| [IccFlPJxHZjDesvSjp](blurls/IccFlPJxHZjDesvSjp.json) | Liam Vickers - Disassembly Required (Preview)                                 |
+| [YCZATHNtWiAvMZGaah](blurls/YCZATHNtWiAvMZGaah.json) | Liam Vickers - Disassembly Required (Stereo Track)                            |
 | [vBGQUULeIETezKftrt](blurls/vBGQUULeIETezKftrt.json) | Lil Jon & The East Side Boyz ft. Ying Yang Twins - Get Low                    |
 | [ciRCjOGnFXKDSQqbKQ](blurls/ciRCjOGnFXKDSQqbKQ.json) | Lil Jon & The East Side Boyz ft. Ying Yang Twins - Get Low (Instrumental)     |
 | [kPecXJXYuKmbFDXBQA](blurls/kPecXJXYuKmbFDXBQA.json) | Lil Jon & The East Side Boyz ft. Ying Yang Twins - Get Low (Preview)          |
