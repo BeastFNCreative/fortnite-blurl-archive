@@ -10,6 +10,7 @@ MOTD Video Content from PRM Service or FortniteContent.
 
 | VUID | Description                |
 | :-------- | :------------------------- |
+| [BLmxdHhXtRsBehylcl](blurls/BLmxdHhXtRsBehylcl.json) | Fortnite x Jumanji Video |
 | [HxiMUWVmkJPALRuQfR](blurls/HxiMUWVmkJPALRuQfR.json) | Serenade's Song Visualizer |
 | [HqRxYilThkGTObaSrB](blurls/HqRxYilThkGTObaSrB.json) | Chapter 6 Season 1 Iron Man Outfit Showcase |
 | [HNOMCaxJdKuUpleUHV](blurls/HNOMCaxJdKuUpleUHV.json) | LEGO Fortnite Expeditions Trailer |
