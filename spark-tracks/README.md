@@ -154,6 +154,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [BSqgxwfnohxHXfhRkn](blurls/BSqgxwfnohxHXfhRkn.json) | Ariana Grande - Into You (Preview)                                            |
 | [sVgTUcHjMcPaCcnhBR](blurls/sVgTUcHjMcPaCcnhBR.json) | Ariana Grande - Into You (Stereo Track)                                       |
 | [HMdZlSKrMnknLDKbUo](blurls/HMdZlSKrMnknLDKbUo.json) | Ariana Grande - Into You (Stereo Track) (Unused)                              |
+| [xRiZBJRszsjijSkQaJ](blurls/xRiZBJRszsjijSkQaJ.json) | Ariana Grande - hate that i made you love me                                  |
+| [XoIRCPNcVliBuoIKuf](blurls/XoIRCPNcVliBuoIKuf.json) | Ariana Grande - hate that i made you love me (Instrumental)                   |
+| [IjVIGnDHUXBDVLTDYk](blurls/IjVIGnDHUXBDVLTDYk.json) | Ariana Grande - hate that i made you love me (Preview)                        |
+| [BQivGgPXufclllslRt](blurls/BQivGgPXufclllslRt.json) | Ariana Grande - hate that i made you love me (Stereo Track)                   |
 | [ycfVewBbZHQBOZfpmi](blurls/ycfVewBbZHQBOZfpmi.json) | Ariana Grande - positions                                                     |
 | [MvnfjGtjwEXGpspXnz](blurls/MvnfjGtjwEXGpspXnz.json) | Ariana Grande - positions (Instrumental)                                      |
 | [IIfaOKOrKgaHwwFHSN](blurls/IIfaOKOrKgaHwwFHSN.json) | Ariana Grande - positions (Preview)                                           |
@@ -691,6 +695,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [ShntqhqsoxyCZyjOzW](blurls/ShntqhqsoxyCZyjOzW.json) | DragonForce - Through the Fire and Flames (Instrumental)                      |
 | [YqNMhHmCErMmhoumwg](blurls/YqNMhHmCErMmhoumwg.json) | DragonForce - Through the Fire and Flames (Preview)                           |
 | [fdaviFcgSXhzLINppu](blurls/fdaviFcgSXhzLINppu.json) | DragonForce - Through the Fire and Flames (Stereo Track)                      |
+| [zLXePADEWrGJVCVMLX](blurls/zLXePADEWrGJVCVMLX.json) | DragonForce ft. Alissa White-Gluz - Burning Heart                             |
+| [hNKoomnvtChVHyJuAC](blurls/hNKoomnvtChVHyJuAC.json) | DragonForce ft. Alissa White-Gluz - Burning Heart (Instrumental)              |
+| [KhVNtrezaXVaZwxvFm](blurls/KhVNtrezaXVaZwxvFm.json) | DragonForce ft. Alissa White-Gluz - Burning Heart (Preview)                   |
+| [MjyNIdUEYyhuvPDCsX](blurls/MjyNIdUEYyhuvPDCsX.json) | DragonForce ft. Alissa White-Gluz - Burning Heart (Stereo Track)              |
 | [WxnvaleNvqQbeLWMkS](blurls/WxnvaleNvqQbeLWMkS.json) | Drake - NOKIA                                                                 |
 | [YeTSlqzQLbZateIaEZ](blurls/YeTSlqzQLbZateIaEZ.json) | Drake - NOKIA (Instrumental)                                                  |
 | [ZPttvHYywiAnnAqomS](blurls/ZPttvHYywiAnnAqomS.json) | Drake - NOKIA (Preview)                                                       |
@@ -1961,6 +1969,10 @@ Jam Track Audio Data from Fortnite Festival.
 | [ipUBkifhqXnbiRBBrY](blurls/ipUBkifhqXnbiRBBrY.json) | Kid Cudi - Day 'N' Nite (Instrumental)                                        |
 | [FtkhWEQpGASLvvKfAv](blurls/FtkhWEQpGASLvvKfAv.json) | Kid Cudi - Day 'N' Nite (Preview)                                             |
 | [jwmUevJvRSozxObwPH](blurls/jwmUevJvRSozxObwPH.json) | Kid Cudi - Day 'N' Nite (Stereo Track)                                        |
+| [pvpkncGFFaGhPEjbzF](blurls/pvpkncGFFaGhPEjbzF.json) | KISS - Rock N Roll All Nite                                                   |
+| [iQPYuCtwsIRAsgWQOR](blurls/iQPYuCtwsIRAsgWQOR.json) | KISS - Rock N Roll All Nite (Instrumental)                                    |
+| [KUWQqwNzfejKFlfbwn](blurls/KUWQqwNzfejKFlfbwn.json) | KISS - Rock N Roll All Nite (Preview)                                         |
+| [gGxZKMlNGXkdiKCLtP](blurls/gGxZKMlNGXkdiKCLtP.json) | KISS - Rock N Roll All Nite (Stereo Track)                                    |
 | [kEMygsHNLeElQRtOie](blurls/kEMygsHNLeElQRtOie.json) | Kizuna AI - future base                                                       |
 | [MOXvwCdsQiDCaVRFsX](blurls/MOXvwCdsQiDCaVRFsX.json) | Kizuna AI - future base (v2)                                                  |
 | [OKTjATtQAbDGSYxDmr](blurls/OKTjATtQAbDGSYxDmr.json) | Kizuna AI - future base (Instrumental)                                        |
